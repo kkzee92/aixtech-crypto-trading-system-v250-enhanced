@@ -1,0 +1,7 @@
+# Paper-trading / research dependencies only
+# Pin versions in production research environments
+pandas>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+# Optional for enhanced indicators / backtesting
+# ta-lib or pure-python alternatives can be added carefully after review
